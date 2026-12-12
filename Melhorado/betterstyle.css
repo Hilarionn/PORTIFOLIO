@@ -15,6 +15,10 @@ body{
 
 }
 
+.fa-solid.fa-code{
+    color: #3b82e6;
+}
+
 .cabecalho h2{
 color: white;
 margin-left: 80px;
@@ -75,6 +79,7 @@ margin-left: 80px;
 .paragrafo{
     color: #666666;
     font-family: Arial, Helvetica, sans-serif;
+    
 }
 
 #Hilarion{
@@ -113,19 +118,21 @@ margin-left: 80px;
     text-align: center;
     color:#103554;
     font-size: 2em;
+
     
     
 }
 
 .trajetoria ul{
     list-style: none;
+
 }
 
 
 .caixas{
     display: flex;
     gap: 20px;
-    
+
     
 }
 
@@ -153,6 +160,8 @@ margin-left: 80px;
     color: darkslategrey;
     font-weight: bold;
     font-size: 0.9em;
+    padding-left: 30px;
+    padding-right: 30px;
 }
 
 .Box ul li{
@@ -163,3 +172,26 @@ margin-left: 80px;
 .menor{
     color: grey;
 }
+
+/*============ PROJETOS ==========*/
+
+.projetos{
+    margin-top: 100px;
+    text-align: center;
+    color: grey;
+    font-weight: bold;
+}
+
+.projetos p {
+    position: relative;
+    top: 30px;
+}
+
+.parte-baixo{
+    background-color: white;
+    width: 100vw;
+    margin-left: calc((1100px - 100vw) / 2);
+
+}
+
+/*========== PARTE DE BAIXO ==========*/
