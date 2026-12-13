@@ -19,6 +19,9 @@ body{
     min-height: 10vh;
     align-items: center;
     padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 
 }
 
@@ -99,7 +102,7 @@ margin: 0;
     
 }
 
-#Hilarion{
+.Hilarion{
     color: #3b82e6;
 }
 
@@ -119,7 +122,12 @@ margin: 0;
 }
 
 .botao2{
-    background-color: red
+    background-color: #E8F0FE;
+    color: #3b82e6;
+    width: fit-content;
+    border-radius: 5px;
+    padding: 15px;
+    margin: auto auto 0;
 }
 
 .botao:hover, .botao2:hover{
@@ -147,8 +155,8 @@ margin: 0;
 
 .trajetoria ul{
     list-style: none;
-
 }
+
 
 
 .caixas{
@@ -167,6 +175,12 @@ margin: 0;
     border-radius: 10px;
     text-align: center;
     padding: 20px;
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.projetosdestaque li{
+    display: flex;
+    flex-direction: column;
 }
 
 .Box h3, .projetosdestaque h3{
@@ -228,4 +242,81 @@ margin: 0;
     margin: 4vh auto;
 }
 
+.projetosdestaque ul li{
+    color: grey;
 
+}
+
+.projetosdestaque ul li img{
+    border-radius: 3%;
+    height: 150px;
+    object-fit: cover;
+    width: auto;
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.55);
+    max-width: 200px;
+}
+
+
+/*FOOTER*/
+
+footer{
+    background-color: #103554;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    min-height: 10vh;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.finalizacao{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.finalizacao h2{
+    margin: 0;
+    color: white;
+}
+
+.finalizacao h2 span{
+    color: #3b82e6;
+}
+
+.finalizacao ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.finalizacao ul li:hover{
+    color: #3b82e6;
+    text-decoration: underline;
+    cursor:pointer;
+    text-underline-offset: 10px;
+    font-weight: bold;
+}
+
+.finalizacao ul li a{
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.finalizacao ul li a:hover{
+    color: #3b82e6;
+    cursor: pointer;
+}
+
+#copyright{
+color: #b0bec5;
+    font-size: 12px;
+    text-align: center;
+}
