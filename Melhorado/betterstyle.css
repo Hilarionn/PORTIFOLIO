@@ -11,7 +11,7 @@ body{
 }
 
 /*========== CABEÇALHO ==========*/
-.cabecalho{
+.cabecalho-principal{
     background-color: #103554;
     display: flex;
     flex-wrap: wrap;
@@ -29,15 +29,15 @@ body{
     color: #3b82e6;
 }
 
-.cabecalho h2{
+.cabecalho-principal h2{
 color: white;
 margin: 0;
 }
-.cabecalho h2 span {
+.cabecalho-principal h2 span {
     color: #3b82e6;
 }
 
-.cabecalho ul{
+.cabecalho-principal ul{
     list-style: none;
     display: flex;
     gap: 40px;
@@ -47,7 +47,7 @@ margin: 0;
     padding: 0;
 }
 
-.cabecalho ul li:hover{
+.cabecalho-principal ul li:hover{
     color: #3b82e6;
     text-decoration: underline;
     cursor:pointer;
@@ -58,14 +58,14 @@ margin: 0;
 /*========== PERFIL ==========*/
 
 
-.perfil, .parte-baixo{
+.secao-apresentacao, .parte-baixo{
     align-items: center;
     background-color: whitesmoke;
     width: 100vw;
     margin-left: calc(50% - 50vw);
 }
 
-.perfil {
+.secao-apresentacao {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -75,7 +75,7 @@ margin: 0;
     padding-block: 4vh;
 }
 
-.perfil img{
+.secao-apresentacao img{
     border-radius: 50%;
     height: 150px;
     object-fit: cover;
@@ -84,7 +84,7 @@ margin: 0;
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.55);
 }
 
-.perfil .descricao > p:first-child {
+.secao-apresentacao .descricao > p:first-child {
     font-size: 2em;
     font-family: 'Nunito', sans-serif;
     font-weight: bold;
@@ -113,7 +113,7 @@ margin: 0;
     width: fit-content;
 }
 
-.botao{
+.botao-destaque{
     background-color: #3b82e6;
     width: fit-content;
     border-radius: 5px;
@@ -121,7 +121,7 @@ margin: 0;
     padding: 15px;
 }
 
-.botao2{
+.botao-projeto{
     background-color: #E8F0FE;
     color: #3b82e6;
     width: fit-content;
@@ -130,7 +130,7 @@ margin: 0;
     margin: auto auto 0;
 }
 
-.botao:hover, .botao2:hover{
+.botao-destaque:hover, .botao-projeto:hover{
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.55);
     cursor: pointer;
     font-weight: bold;
@@ -139,12 +139,12 @@ margin: 0;
 /*========== INFORMAÇÕES PROFISSIONAIS ==========*/
 
 
-.conteudo {
+.container-principal {
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.conteudo h2{
+.container-principal h2{
     text-align: center;
     color:#103554;
     font-size: 2em;
@@ -153,24 +153,23 @@ margin: 0;
     
 }
 
-.trajetoria ul{
+.secao-informacoes ul{
     list-style: none;
 }
 
 
 
-.caixas{
+.grupo-cards-profissionais{
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
-
-    
 }
 
 /*Experiencia, Tecnologias, Formacao */
 
-.Box, .projetosdestaque li{
+.card-profissional, .lista-projetos li{
     background-color:whitesmoke;
-    flex: 1;
+    flex: 1 1 280px; /* Capacidade de crescer, diminuir e tamanho base*/
     margin:0px;
     border-radius: 10px;
     text-align: center;
@@ -178,16 +177,16 @@ margin: 0;
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.15);
 }
 
-.projetosdestaque li{
+.lista-projetos li{
     display: flex;
     flex-direction: column;
 }
 
-.Box h3, .projetosdestaque h3{
+.card-profissional h3, .lista-projetos h3{
     color: #103554;
 }
 
-.Box p:nth-of-type(1){
+.card-profissional p:nth-of-type(1){
     border-bottom: 2px solid #D3D3D3;
     border-radius: 2px;
     max-width: 0.4;
@@ -200,7 +199,7 @@ margin: 0;
     padding-right: 30px;
 }
 
-.Box ul li{
+.card-profissional ul li{
     text-align: left;
     margin: 6px;
 }
@@ -211,28 +210,28 @@ margin: 0;
 
 /*============ PROJETOS ==========*/
 
-.projetos{
+.cabecalho-projetos{
     margin-top: 100px;
     text-align: center;
     color: grey;
     font-weight: bold;
 }
 
-.projetos p {
+.cabecalho-projetos p {
     position: relative;
     top: 30px;
 }
 
 
 /*========== PARTE DE BAIXO ==========*/
-.parte-baixo{
+.secao-projetos{
     background-color: white;
     width: 100vw;
-    margin-left: calc((1100px - 100vw) / 2);
+    margin-left: calc(50% - 50vw)
 
 }
 
-.projetosdestaque ul{
+.lista-projetos ul{
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
@@ -242,21 +241,43 @@ margin: 0;
     margin: 4vh auto;
 }
 
-.projetosdestaque ul li{
+.lista-projetos ul li{
     color: grey;
+flex: 0 1 calc((100% - 60px) / 4);
 
 }
 
-.projetosdestaque ul li img{
+.lista-projetos ul li img{
     border-radius: 3%;
     height: 150px;
     object-fit: cover;
-    width: auto;
+    width: 100%;
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.55);
-    max-width: 200px;
+    max-width: 250px;
+    align-self: center;
 }
 
+.area-botao-projetos{
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
 
+.area-botao-projetos a{
+    background-color: #3b82e6;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0,3s;
+    margin-bottom: 25px;
+}
+
+.area-botao-projetos a:hover{
+    background-color: #103554;
+    
+    transform: translateY(-3px);
+}
 /*FOOTER*/
 
 footer{
@@ -269,7 +290,7 @@ footer{
     padding: 0 5%;
 }
 
-.finalizacao{
+.conteudo-rodape{
     width: 100%;
     display: flex;
     justify-content: space-between;
@@ -277,16 +298,16 @@ footer{
     padding: 0;
 }
 
-.finalizacao h2{
+.conteudo-rodape h2{
     margin: 0;
     color: white;
 }
 
-.finalizacao h2 span{
+.conteudo-rodape h2 span{
     color: #3b82e6;
 }
 
-.finalizacao ul{
+.conteudo-rodape ul{
     list-style: none;
     display: flex;
     gap: 40px;
@@ -295,7 +316,7 @@ footer{
     margin: 0;
     padding: 0;
 }
-.finalizacao ul li:hover{
+.conteudo-rodape ul li:hover{
     color: #3b82e6;
     text-decoration: underline;
     cursor:pointer;
@@ -303,14 +324,14 @@ footer{
     font-weight: bold;
 }
 
-.finalizacao ul li a{
+.conteudo-rodape ul li a{
     color: white;
     font-size: 26px;
     text-decoration: none;
     transition: 0.3s;
 }
 
-.finalizacao ul li a:hover{
+.conteudo-rodape ul li a:hover{
     color: #3b82e6;
     cursor: pointer;
 }
