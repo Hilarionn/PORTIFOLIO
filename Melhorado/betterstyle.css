@@ -136,6 +136,10 @@ margin: 0;
     font-weight: bold;
 }
 
+.botao-destaque a{
+    color: white;
+    text-decoration: none;
+}
 /*========== INFORMAÇÕES PROFISSIONAIS ==========*/
 
 
